@@ -1,9 +1,9 @@
-Craftable: Golden Vow
-Remembrance: Metyr Mother of Fingers
-Armament: Thorned Whip
-Boss: Ancestor Spirit
-Ash of War: Flame Skewer
-Spell: Order's Blade
-Staff/Seal: Prince of Death's Staff
-Emote: By My Sword
-Site of Grace: Drainage Channel 
+Craftable:     Glowstone
+Remembrance:   Rykard Lord of Blasphemy
+Armament:      Mace
+Boss:          Loretta Knight of the Haligtree
+Ash of War:    Storm Stomp
+Spell:         Burn, O Flame!
+Staff/Seal:    Dragon Communion Seal
+Emote:         Fancy Spin
+Site of Grace: Ordina, Liturgical Town 

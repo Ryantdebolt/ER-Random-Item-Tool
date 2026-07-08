@@ -11,7 +11,9 @@ armaments = []
 bosses = []
 aows = []
 spells = []
+spellTypes = []
 stavesSeals =[]
+catalyst = []
 emotes = []
 sites = []
 
@@ -24,7 +26,6 @@ for index, row in df.iterrows():
 df = pd.read_csv('Rememberances.csv')
 for index, row in df.iterrows():
     rememberances.append(row["Rememberances"])
-
 
 # Read the rememberances
 df = pd.read_csv('Armaments.csv')
@@ -44,12 +45,12 @@ for index, row in df.iterrows():
 # Read the Spell
 df = pd.read_csv('Spells.csv')
 for index, row in df.iterrows():
-    spells.append(row["Spells"])
-
+    spells.append(row[["Spells", "Type"]])
+    
 # Read the Catalyst
 df = pd.read_csv('StavesSeals.csv')
 for index, row in df.iterrows():
-    stavesSeals.append(row["Staves/Seals"])
+    stavesSeals.append(row[["Catalysts", "Type"]])
 
 # Read the Emote
 df = pd.read_csv('Emotes.csv')
@@ -60,15 +61,33 @@ for index, row in df.iterrows():
 df = pd.read_csv('SitesOfGrace.csv')
 for index, row in df.iterrows():
     sites.append(row["Sites of Grace"])
+    
+# Select the Items to be used
+craftable = random.choice(craftables)
+remembrance = random.choice(rememberances)
+armament = random.choice(armaments)
+boss = random.choice(bosses)
+aow = random.choice(aows)
+spell = random.choice(spells)
+emote = random.choice(emotes)
+site =random.choice(sites)
+
+# cfilter catalysts based on chosen spell
+if spell.Type == "Sorcery":
+    stavesSeals = [c for c in stavesSeals if c.Type == "Staff"]
+else:
+    stavesSeals = [c for c in stavesSeals if c.Type == "Seal"]   
+catalyst = random.choice(stavesSeals)
+
 
 # Save to file for ease of sharing
 with open("crabass.txt", 'w') as txt:
-    txt.write(f"Craftable: {random.choice(craftables)}\n")
-    txt.write(f"Remembrance: {random.choice(rememberances)}\n")
-    txt.write(f"Armament: {random.choice(armaments)}\n")
-    txt.write(f"Boss: {random.choice(bosses)}\n")
-    txt.write(f"Ash of War: {random.choice(aows)}\n")
-    txt.write(f"Spell: {random.choice(spells)}\n")
-    txt.write(f"Staff/Seal: {random.choice(stavesSeals)}\n")
-    txt.write(f"Emote: {random.choice(emotes)}\n")
-    txt.write(f"Site of Grace: {random.choice(sites)}\n")
+    txt.write(f"Craftable:     {craftable}\n")
+    txt.write(f"Remembrance:   {remembrance}\n")
+    txt.write(f"Armament:      {armament}\n")
+    txt.write(f"Boss:          {boss}\n")
+    txt.write(f"Ash of War:    {aow}\n")
+    txt.write(f"Spell:         {spell.Spells}\n")
+    txt.write(f"Staff/Seal:    {catalyst.Catalysts}\n")
+    txt.write(f"Emote:         {emote}\n")
+    txt.write(f"Site of Grace: {site}\n")
