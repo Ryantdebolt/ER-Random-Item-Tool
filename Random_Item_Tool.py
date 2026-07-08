@@ -37,7 +37,7 @@ for index, row in df.iterrows():
     bosses.append(row["Bosses"])
 
 # Read the AOW
-df = pd.read_csv('AOWs.csv')
+df = pd.read_csv('AOWS.csv')
 for index, row in df.iterrows():
     aows.append(row["AOWS"])
 
