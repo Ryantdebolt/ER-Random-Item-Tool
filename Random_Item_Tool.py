@@ -91,3 +91,4 @@ with open("crabass.txt", 'w') as txt:
     txt.write(f"Staff/Seal:    {catalyst.Catalysts}\n")
     txt.write(f"Emote:         {emote}\n")
     txt.write(f"Site of Grace: {site}\n")
+    txt.close

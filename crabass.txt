@@ -1,9 +1,9 @@
-Craftable:     Glowstone
-Remembrance:   Rykard Lord of Blasphemy
-Armament:      Mace
-Boss:          Loretta Knight of the Haligtree
-Ash of War:    Storm Stomp
-Spell:         Burn, O Flame!
-Staff/Seal:    Dragon Communion Seal
-Emote:         Fancy Spin
-Site of Grace: Ordina, Liturgical Town 
+Craftable:     Royal Magic Grease
+Remembrance:   Morgott the Omen King
+Armament:      Commander's Standard
+Boss:          Night's Cavalry (Weeping)
+Ash of War:    Charge Forth
+Spell:         Black Flame
+Staff/Seal:    Godslayer's Seal
+Emote:         Prayer
+Site of Grace: Bridge Leading to the Village 
