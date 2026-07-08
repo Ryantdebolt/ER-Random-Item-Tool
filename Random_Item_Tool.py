@@ -1,6 +1,9 @@
 # Elden Ring race where we must acquire 9 random things.
 # Those things are Craftable, Remembrance, Armament, Boss, Ash of War, Spell,
-# Staff/Seal, Emote, and Site of grace.
+# Staff/Seal, Emote, and Site of Grace.
+
+# Import modules needed to complete opperations
+# Note code will not work without these imports
 import pandas as pd
 import random
 
@@ -72,13 +75,12 @@ spell = random.choice(spells)
 emote = random.choice(emotes)
 site =random.choice(sites)
 
-# cfilter catalysts based on chosen spell
+# Filter catalysts based on chosen spell
 if spell.Type == "Sorcery":
     stavesSeals = [c for c in stavesSeals if c.Type == "Staff"]
 else:
     stavesSeals = [c for c in stavesSeals if c.Type == "Seal"]   
 catalyst = random.choice(stavesSeals)
-
 
 # Save to file for ease of sharing
 with open("crabass.txt", 'w') as txt:
