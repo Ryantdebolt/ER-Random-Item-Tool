@@ -4,6 +4,7 @@
 import pandas as pd
 import random
 
+# Initialize lists
 craftables = []
 rememberances = []
 armaments = []
